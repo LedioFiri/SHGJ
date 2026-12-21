@@ -15,6 +15,14 @@ document.querySelectorAll('.nav__links a').forEach(link => {
 });
 
 const counters = document.querySelectorAll('[data-count]');
+// TODO: Replace this front-end-only handler with the newsletter subscription endpoint.
+document.querySelectorAll('.newsletter-form').forEach(form => {
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    form.querySelector('.newsletter-status').textContent = 'Ky formular nuk është lidhur ende. Mesazhi nuk u dërgua.';
+  });
+});
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const formatNumber = value => new Intl.NumberFormat('sq-AL').format(value);
