@@ -19,7 +19,7 @@
         <a class="skip-link" href="#permbajtja">Kalo te përmbajtja</a>
         <a class="nav__logo" href="index.html"><img src="shgjlogo.png" alt="Logoja e Shqipëria Gjelbëron"><span>Shqipëria Gjelbëron</span></a>
         <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Hap menunë"><span></span><span></span></button>
-        <nav class="nav__links" aria-label="Faqe"><a href="index.html">Kreu</a><a href="index.html#rreth">Rreth nesh</a><a href="index.html#projekte">Projektet</a><a class="is-active" href="sponsors.html">Sponsorët</a><a href="index.html#kontakt">Kontakti</a><a class="nav__mobile-cta" href="index.html#donacione">Mbështet Misionin</a></nav>
+        <nav class="nav__links" aria-label="Faqe"><a href="index.html">Kreu</a><a href="rreth-nesh.html">Rreth nesh</a><a href="projektet.html">Projektet</a><a href="aktivitetet.html">Aktivitetet</a><a aria-current="page" class="is-active" href="sponsors.html">Sponsorët</a><a href="index.html#kontakt">Kontakti</a><a class="nav__mobile-cta" href="dhuro.html">Mbështet Misionin</a></nav>
         <a class="btn btn--primary nav__cta" href="index.html#kontakt">Na kontakto</a>
       </div>
     </header>
@@ -46,9 +46,166 @@
           <ul class="partner-grid partner-grid--single"><!-- Grant: replace logo, amount or support type, years, description --><li data-status="ended"><img class="partner-logo" src="assets/placeholders/partner-1.svg" alt="Logo e partnerit të grantit"><strong>€00,000</strong><time datetime="2020">2020 - 2023</time><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sit amet nulla ut nibh cursus auctor, në mbështetje të punës mjedisore.</p></li></ul>
         </div>
       </section>
-      <section class="partner-cta" aria-labelledby="partner-cta-h"><div class="wrap"><h2 id="partner-cta-h">Le të krijojmë më shumë hapësirë për natyrën.</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Na shkruani për të nisur një bashkëpunim.</p><a class="btn btn--light" href="mailto:kontakt@example.org">Na kontakto për partneritet</a></div></section>
+      <section class="partner-cta" aria-labelledby="partner-cta-h"><div class="wrap"><h2 id="partner-cta-h">Le të krijojmë më shumë hapësirë për natyrën.</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Na shkruani për të nisur një bashkëpunim.</p><a class="btn btn--light" href="mailto:shqiperiagjelberon@gmail.com">Na kontakto për partneritet</a></div></section>
     </main>
-    <footer class="footer"><div class="wrap footer__grid"><nav><a href="index.html#rreth">Rreth nesh</a><a href="index.html#projekte">Projektet</a></nav><div class="footer__brand"><img src="shgjlogo.png" alt="Logoja e Shqipëria Gjelbëron"><strong>Shqipëria Gjelbëron</strong></div><nav><a href="index.html#kontakt">Kontakti</a><a href="index.html">Kreu</a></nav></div><div class="wrap footer__bottom"><span>© 2026 Shqipëria Gjelbëron</span><span>Logot do të shtohen nga organizata.</span></div></footer>
+    <footer class="footer">
+            <div class="wrap footer__newsletter">
+                <div>
+                    <h2>
+                        Merr lajmet për aktivitetet tona
+                    </h2>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                </div>
+                <form class="newsletter-form" novalidate="">
+                    <label for="newsletter-email-home">
+                        Emaili juaj
+                    </label>
+                    <div>
+                        <input id="newsletter-email-home" name="email" placeholder="emaili@juaj.com" required=""
+                            type="email" />
+                        <button class="btn btn--light" type="submit">
+                            Abonohu
+                        </button>
+                    </div>
+                    <!-- TODO: Lidhni formularin me endpoint-in e abonimit. -->
+                    <p class="newsletter-privacy">
+                        Duke u abonuar pranoni
+                        <a href="documents/politika-e-privatesise.pdf" rel="noopener" target="_blank">
+                            politikën e privatësisë
+                        </a>
+                        .
+                    </p>
+                    <p aria-live="polite" class="newsletter-status">
+                    </p>
+                </form>
+            </div>
+            <div class="wrap footer__grid">
+                <div class="footer__brand">
+                    <img alt="Logoja e Shqipëria Gjelbëron" src="shgjlogo.png" />
+                    <strong>
+                        Shqipëria Gjelbëron
+                    </strong>
+                    <p>
+                        Nuk mjafton të mbjellim një pemë. Duhet të kujdesemi që ajo të rritet.
+                    </p>
+                    <small>
+                        Në bashkëpunim me AKZM, AKP dhe bashkitë.
+                    </small>
+                </div>
+                <nav aria-label="Lidhje në fund">
+                    <h2>
+                        Faqet
+                    </h2>
+                    <a href="rreth-nesh.html">
+                        Rreth nesh
+                    </a>
+                    <a href="projektet.html">
+                        Projektet
+                    </a>
+                    <a href="aktivitetet.html">
+                        Aktivitetet
+                    </a>
+                    <a href="index.html#ndikimi">
+                        Ndikimi
+                    </a>
+                    <a href="sponsors.html">
+                        Sponsorët
+                    </a>
+                    <a href="index.html#kontakt">
+                        Kontakti
+                    </a>
+                </nav>
+                <div class="footer__contact">
+                    <h2>
+                        Kontakt
+                    </h2>
+                    <address>
+                        <a href="mailto:shqiperiagjelberon@gmail.com">
+                            shqiperiagjelberon@gmail.com
+                        </a>
+                        <a href="tel:+355686667390">
+                            +355 068 666 7390
+                        </a>
+                        <span>
+                            Tiranë, Shqipëri
+                        </span>
+                    </address>
+                    <div class="footer__socials">
+                        <a aria-label="Instagram" href="https://www.instagram.com/shqiperia_gjelberon?lqvp=dGhidWphaGgwZ28y" rel="noopener noreferrer" target="_blank">
+                            <svg aria-hidden="true" viewbox="0 0 24 24">
+                                <rect height="18" rx="5" width="18" x="3" y="3">
+                                </rect>
+                                <circle cx="12" cy="12" r="4">
+                                </circle>
+                                <circle cx="17.5" cy="6.5" r="1">
+                                </circle>
+                            </svg>
+                        </a>
+                        <a aria-label="Facebook" href="https://www.facebook.com/share/1G7tYp7631/?mibextid=wwXIfr" rel="noopener noreferrer" target="_blank">
+                            <svg aria-hidden="true" viewbox="0 0 24 24">
+                                <path
+                                    d="M14 21v-8h3l.5-3H14V8.2c0-.9.3-1.5 1.6-1.5H18V4c-.4-.1-1.3-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3V10H8.5v3h2.8v8">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <nav aria-label="Merr pjesë">
+                    <h2>
+                        Merr pjesë
+                    </h2>
+                    <!-- replace with WhatsApp group invite URL -->
+                    <a href="#" rel="noopener noreferrer" target="_blank">
+                        Bashkohu në WhatsApp
+                    </a>
+                    <a href="bashkohu.html">
+                        Bëhu vullnetar
+                    </a>
+                    <a class="btn btn--light" href="dhuro.html">
+                        Dhuro
+                    </a>
+                    <a href="sponsors.html#bashkepuno">
+                        Bëhu partner
+                    </a>
+                </nav>
+            </div>
+            <div class="wrap footer__bottom">
+                <div>
+                    <span>
+                        © 2026 Shqipëria Gjelbëron
+                    </span>
+                    <!-- TODO: Zëvendësoni të dhënat e regjistrimit. -->
+                    <span>
+                        Organizatë jofitimprurëse e regjistruar. NIPT: 00000000X. Nr. regjistrimi: 000.
+                    </span>
+                </div>
+                <nav aria-label="Lidhje ligjore">
+                    <a href="documents/politika-e-privatesise.pdf" rel="noopener" target="_blank">
+                        Politika e privatësisë
+                        <small>
+                            PDF
+                        </small>
+                    </a>
+                    <a href="documents/kushtet-e-perdorimit.pdf" rel="noopener" target="_blank">
+                        Kushtet e përdorimit
+                        <small>
+                            PDF
+                        </small>
+                    </a>
+                    <a href="documents/statuti.pdf" rel="noopener" target="_blank">
+                        Statuti
+                        <small>
+                            PDF
+                        </small>
+                    </a>
+                    <a href="kredite-fotografike.html">
+                        Kredite e fotove
+                    </a>
+                </nav>
+            </div>
+        </footer>
   </div>
   <script src="script.js"></script>
 </body>

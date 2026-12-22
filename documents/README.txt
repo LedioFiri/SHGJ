@@ -1,1 +1,5 @@
-Place the real PDF files here with exactly these names.
+The site expects these files here when they are available:
+
+politika-e-privatesise.pdf
+kushtet-e-perdorimit.pdf
+statuti.pdf
